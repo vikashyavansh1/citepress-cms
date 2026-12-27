@@ -41,7 +41,7 @@ Your page saves itself as a draft while you write. Nobody can see it yet.
 
 1. Press **Publish** at the top right.
 2. Look at "Before it goes out". It tells you when a title, a search description or the description of a picture is missing, and whether visitors see the title above your text. You can publish all the same.
-3. Leave **Now** chosen, or choose **On a day you choose**.
+3. Leave **Now** chosen, or choose **On a day you choose**. On a phone it is called **Later**.
 
 <p>
   <picture>

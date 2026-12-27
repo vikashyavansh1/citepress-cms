@@ -20,7 +20,7 @@
 
 **Can my WordPress theme or plugins be used?** No. Your posts, pages, pictures and comments move, your theme and plugins do not. See [Move from WordPress](move-from-wordpress.md).
 
-**Can I have pages in several languages?** Yes. You write the translations, and CitePress tells search engines which pages belong together. For visitors, add the block **Language switcher** to your header under **Appearance**, **Templates**. The admin itself is in English.
+**Can I have pages in several languages?** Yes. You write the translations, and CitePress tells search engines which pages belong together. Open a page, then **Language** in the page settings, and choose a language under **Add a language**: you get a copy as a draft, and write the translation there. For visitors, add the block **Language switcher** to your header under **Appearance**, **Templates**. The admin itself is in English.
 
 **Can I open a shop?** Yes, with our plugin Cite Commerce. Your customers pay with Stripe, PayPal or Razorpay, by bank transfer or on delivery. You need an account of your own at the payment company. You can bring in products from [WooCommerce](move-from-wordpress.md#what-comes-with-you).
 
@@ -30,7 +30,7 @@
 
 **Can readers write comments?** Yes, under your posts. Switch on **Allow comments** under **Settings**, **Discussion**, and press **Save changes**. By default a new comment waits until you approve it.
 
-**Can a client look at the site and leave notes?** Yes. Open **Users**, **Roles**, **Viewer**, and switch on **Leave feedback on any page**. Then invite the client with the role **Viewer**. They sign in, open your site, press **Feedback** at the top, click on the page and write what should change. They cannot change anything themselves.
+**Can a client look at the site and leave notes?** Yes. Open **Users**, **Roles**, **Viewer**, and switch on **Leave feedback on any page**. Switch off **See the activity log** there too, or the client sees who signed in, with the email addresses. Then invite the client with the role **Viewer**. They sign in, open your site, press **Feedback** at the top, click on the page and write what should change. They cannot change anything themselves.
 
 <p>
   <picture>

@@ -65,7 +65,7 @@ You should see what the file holds. Nothing is written yet.
 ## 4. Choose where everything goes
 
 1. Look at the list "Their type". Posts go to posts and pages to pages. For anything else, choose where it goes, or **Leave it out**.
-2. Under "Authors", choose **Create an account for each one** or **Make me the author of everything**. New accounts are switched off, so nobody can sign in with them. To let somebody in later, open **Users**, and at the name press **Reactivate** and then **Send reset link**. Passwords do not come along.
+2. Under "Authors", choose **Create an account for each one** or **Make me the author of everything**. New accounts are switched off, so nobody can sign in with them. To let somebody in later, open **Users**, and at the name press **Reactivate** and then **Send reset link**. They are contributors then: they write, and somebody else publishes. For more, press **Edit** and choose another role. Passwords do not come along.
 3. Leave **Fetch the pictures too** and **Point old links at this site** switched on.
 4. Press the **Import** button. It shows how many items come over.
 
@@ -74,7 +74,7 @@ You should see "Bringing your site over". You can leave this page; it keeps goin
 ## 5. Check the result
 
 1. At the end you see how many items came over. If some pictures did not arrive, press **Try all … again**. The old site has to be online for that.
-2. Press **Check every URL**. It goes through the addresses of your old posts and pages and shows which ones work here. Addresses of single pictures and of authors are not among them. A post that was private or had a password arrives as a draft, and counts as not working until you publish it. So does everything that was public, if you brought it in as drafts. For any other, open **SEO**, **Redirects**, and send it to the right page. Then check again.
+2. Press **Check every URL**. It goes through the addresses of your old posts and pages and shows which ones work here. Addresses of single pictures and of authors are not among them. A post that had a password arrives as a draft, and counts as not working until you publish it. So does everything that was public, if you brought it in as drafts. A private post is a draft too, but its address is not checked, because no visitor ever saw it. For any other, open **SEO**, **Redirects**, and send it to the right page. Then check again.
 3. Open **See your posts** and look at a few posts, above all long ones and those with pictures.
 4. Do you want to show comments? Open **Settings**, **Discussion**, switch on **Allow comments** and press **Save changes**. They appear under your posts, not under pages.
 
@@ -82,7 +82,7 @@ You should see "Bringing your site over". You can leave this page; it keeps goin
 
 **Your old site showed its posts on a page of its own?** At `/blog`, CitePress shows them by itself, so an empty page from there arrives as a draft. A page at another address, for example `/news`, arrives empty. Put it in the trash. Then open **SEO**, **Redirects**, and send `/news` to `/blog`.
 
-You can run the import again, for example when you have written something new in WordPress. Nothing is doubled, and what you have edited in CitePress stays as it is. **New comments on posts that are already here do not come along.** So close the comments in WordPress before you import, or import shortly before you switch.
+You can run the import again, for example when you have written something new in WordPress. Choose the same places for everything as the first time. Nothing is doubled, and what you have edited in CitePress stays as it is. **New comments on posts that are already here do not come along.** So close the comments in WordPress before you import, or import shortly before you switch.
 
 ## 6. Build the parts that WordPress plugins and your theme did
 
