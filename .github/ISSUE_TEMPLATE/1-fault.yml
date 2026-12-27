@@ -1,0 +1,78 @@
+name: Something does not work
+description: A fault in CitePress, in the installation or on your site
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. **Everybody can read this.** Leave out passwords, sign-in links, licence keys, names and email addresses.
+
+        Is it a security vulnerability? Then please stop here. Open the security tab at the top of this repository and use **Report a vulnerability**. Nobody else can read that.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Installing CitePress
+        - Updating CitePress
+        - In the admin
+        - On the website that visitors see
+        - Moving from WordPress
+        - Claude, ChatGPT or another AI app
+        - A plugin
+        - Somewhere else
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Step by step, so that we can do the same.
+      placeholder: |
+        1. I opened Posts and pressed Add new.
+        2. I typed a title and chose a picture.
+        3. I pressed Publish.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: What the screen said, word for word. You can drop a picture of the screen here.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: Which version of CitePress?
+      description: It is in the admin under Dashboard, Updates. If the installation did not finish, write "not installed".
+      placeholder: "0.28.12"
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: Your server
+      description: Its system and its memory, if you know them.
+      placeholder: "Ubuntu 24.04, 4 GB"
+  - type: textarea
+    id: output
+    attributes:
+      label: What your server says
+      description: |
+        If the site does not open: what `sudo citepress status` shows.
+        If the installation stopped: what `sudo tail -n 60 /var/log/citepress-install.log` shows. The address of your site can be in it.
+      render: text
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send it
+      options:
+        - label: I took out passwords, sign-in links, licence keys, names and email addresses.
+          required: true
+        - label: I looked whether somebody has reported this already.
+          required: true

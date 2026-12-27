@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help with an installation, a sign-in or a backup
+    url: https://citepress.org/help
+    about: What to do when something stopped, with the commands to copy.
+  - name: A purchase, a refund or a licence key
+    url: https://citepress.org/contact
+    about: Please write to us there, so that nobody else can read it.

@@ -1,0 +1,37 @@
+name: A question, or a guide is wrong
+description: Ask how something works, or tell us which step in a guide needs a repair
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everybody can read this.** Leave out passwords, sign-in links, licence keys, names and email addresses. For a purchase, a refund or a licence key, use the contact page.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - A question
+        - A guide is wrong or out of date
+        - A guide is missing or hard to follow
+    validations:
+      required: true
+  - type: input
+    id: guide
+    attributes:
+      label: Which guide?
+      description: Its name, or its address. Leave it empty if your question is about something else.
+      placeholder: Install CitePress, step 3
+  - type: textarea
+    id: text
+    attributes:
+      label: Your question, or what is wrong
+      description: For a guide, write what it says and what you see instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Which version of CitePress?
+      description: It is in the admin under Dashboard, Updates.
+      placeholder: "0.28.12"
