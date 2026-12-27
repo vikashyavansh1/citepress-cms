@@ -80,6 +80,8 @@ You should see "Bringing your site over". You can leave this page; it keeps goin
 
 **You already have a page at an old address,** for example "Contact"? Yours stays there. The old one gets another address, and the result names it.
 
+**Your old site showed its posts on a page of its own?** At `/blog`, CitePress shows them by itself, so an empty page from there arrives as a draft. A page at another address, for example `/news`, arrives empty. Put it in the trash. Then open **SEO**, **Redirects**, and send `/news` to `/blog`.
+
 You can run the import again, for example when you have written something new in WordPress. Nothing is doubled, and what you have edited in CitePress stays as it is. **New comments on posts that are already here do not come along.** So close the comments in WordPress before you import, or import shortly before you switch.
 
 ## 6. Build the parts that WordPress plugins and your theme did
