@@ -23,7 +23,7 @@ There are two ways to import. You need no plugin in WordPress for either.
 | Titles and descriptions from Yoast or Rank Math | Yes | No |
 | Classic menus, up to two levels | Yes | No |
 
-**Take the export file if you can sign in to WordPress.** The address is for a site where you cannot.
+**Take the export file if you can sign in to WordPress.** The address is for a site where you cannot. Private posts and posts with a password arrive as drafts, so nothing becomes public that was not public before.
 
 These things stay behind: your theme and its page templates, plugins and what they stored, "Additional CSS", menus and templates made in the WordPress site editor, passwords, and items in the trash.
 
@@ -45,7 +45,7 @@ You should get a file that ends with `.xml`. It holds the texts. The pictures ar
 ## 3. Read the file in CitePress
 
 1. Open **Tools**, **Import**, and choose **WordPress export file**.
-2. Press **Choose a file** and take the file from step 2. The page says how large it may be. If yours is larger, export it in parts: in WordPress, choose **Posts** with a start and an end date instead of **All content**.
+2. Press **Choose a file** and take the file from step 2. The page says how large it may be. If yours is larger, export it in parts: in WordPress, choose **Posts** with a start and an end date instead of **All content**, and then **Pages** in the same way. Menus come along only with **All content**.
 3. Press **Read the file**.
 
 You should see what the file holds. Nothing is written yet.
@@ -64,8 +64,8 @@ You should see what the file holds. Nothing is written yet.
 
 ## 4. Choose where everything goes
 
-1. Look at "Their types". Posts go to posts and pages to pages. For anything else, choose where it goes, or **Leave it out**.
-2. Under "Authors", choose **Create an account for each one** or **Make me the author of everything**. New accounts are switched off, so nobody can sign in with them until you allow it.
+1. Look at the list "Their type". Posts go to posts and pages to pages. For anything else, choose where it goes, or **Leave it out**.
+2. Under "Authors", choose **Create an account for each one** or **Make me the author of everything**. New accounts are switched off, so nobody can sign in with them. To let somebody in later, open **Users**, and at the name press **Reactivate** and then **Send reset link**. Passwords do not come along.
 3. Leave **Fetch the pictures too** and **Point old links at this site** switched on.
 4. Press the **Import** button. It shows how many items come over.
 
@@ -74,15 +74,17 @@ You should see "Bringing your site over". You can leave this page; it keeps goin
 ## 5. Check the result
 
 1. At the end you see how many items came over. If some pictures did not arrive, press **Try all … again**. The old site has to be online for that.
-2. Press **Check every URL**. It goes through the addresses of your old posts and pages and shows which ones work here. Addresses of single pictures and of authors are not among them. An old draft counts as not working until you publish it. For any other, open **SEO**, **Redirects**, and send it to the right page. Then check again.
+2. Press **Check every URL**. It goes through the addresses of your old posts and pages and shows which ones work here. Addresses of single pictures and of authors are not among them. A post that was private or had a password arrives as a draft, and counts as not working until you publish it. So does everything that was public, if you brought it in as drafts. For any other, open **SEO**, **Redirects**, and send it to the right page. Then check again.
 3. Open **See your posts** and look at a few posts, above all long ones and those with pictures.
-4. Do you want to show comments? Open **Settings**, **Discussion**, and switch on **Allow comments**.
+4. Do you want to show comments? Open **Settings**, **Discussion**, switch on **Allow comments** and press **Save changes**. They appear under your posts, not under pages.
+
+**You already have a page at an old address,** for example "Contact"? Yours stays there. The old one gets another address, and the result names it.
 
 You can run the import again, for example when you have written something new in WordPress. Nothing is doubled, and what you have edited in CitePress stays as it is. **New comments on posts that are already here do not come along.** So close the comments in WordPress before you import, or import shortly before you switch.
 
 ## 6. Build the parts that WordPress plugins and your theme did
 
-- **Front page, menu and header:** [First steps](first-steps.md), steps 4 and 5
+- **Front page, menu and header:** [First steps](first-steps.md), steps 4 and 5. With the export file your old menu is already under **Appearance**, **Menus**, so you only need the header that shows it.
 - **Contact form:** [First steps](first-steps.md), step 6. Forms of WordPress plugins do not come along.
 - **Email:** [Email](email.md)
 - **Shop, courses, newsletter:** [Plugins and themes](plugins-and-themes.md)

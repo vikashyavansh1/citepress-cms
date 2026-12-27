@@ -102,7 +102,7 @@ You need this when your site was at `new.example.com` for a while and now moves 
 
    You should see `Site: https://www.example.com` and `Answers: yes`. If it says that CitePress is still starting, wait some minutes and ask again.
 
-6. Open the new address and sign in with your password. Your site asks the first questions once more, such as its name. Passkeys belong to the old address, so add them again under **Users**, **Your profile**.
+6. Open the new address and sign in with your password. Your site asks the first questions once more, such as its name. Passkeys belong to the old address, so add them again under **Users**, **Your profile**, **Security**.
 7. If your site has CitePress Pro, open **Settings**, **Plan**, and press **Move the key here**. Do it within 14 days.
 8. Connect your AI apps again with the new address. See [Connect Claude or ChatGPT](connect-ai-apps.md).
 

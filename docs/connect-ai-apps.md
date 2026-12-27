@@ -44,14 +44,16 @@ An app can never do more than your own account. Inside that, you choose:
 | Permission | What it means | At first |
 |---|---|:---:|
 | **Read** | See everything that your account can open, also drafts and form messages | On |
-| **Write** | Create, edit and delete drafts. Upload, describe and delete files. Change categories and tags. Answer feedback. It cannot publish a page, or change the text of a live one. **A deleted file is gone for good, also from the pages that show it** | On |
-| **Publish** | Put pages live, change them there and take them down. Visitors see it at once | Off |
+| **Write** | Create, edit and delete drafts. Upload, describe and delete files. Change categories and tags. Answer feedback. Prepare code snippets, and switch off or delete one that is live. It cannot publish a page, or change the text of a live one. **A deleted file is gone for good, also from the pages that show it** | On |
+| **Publish** | Put pages and code snippets live, change them there and take them down. Visitors see it at once | Off |
 | **Moderate comments** | Approve comments, mark them as spam or delete them | Off |
 | **Administer** | Change settings, menus, templates, forms and the roles of users, at once and on the live site. Only [these things](#what-an-ai-app-cannot-do) are left to you. Give it only to an app that you would trust with your password | Off |
 
 What the app reads goes to the company that makes it. Think of that if people send you private things. If the app should not see form messages, or not delete files and categories, connect it with an account that cannot do it either, for example one with the role **Author**.
 
 To choose other permissions later, disconnect the app and connect it again.
+
+**A plugin can have tools of its own for AI apps.** No app sees them until you allow them: open **Plugins**, **Installed**, press **Details** beside the plugin, open **Tools for AI apps** and press **Allow tools**. The app sees them after it connects again.
 
 ## Try it
 
@@ -85,12 +87,12 @@ An app with **Publish** or **Administer** can change the site at once.
 
 ## Undo a change
 
-1. Open **Cite MCP** and look at "What they did".
-2. Press **Undo** beside the change.
+1. Open **Cite MCP** and look at "What they did". It lists what an app has deleted or overwritten. Everything else is under **All activity** there.
+2. Press **Undo** beside the change and confirm it. Anything changed there since then is lost.
 
 You should see "Already undone" there. For the text of a page or post there is no Undo here: open it in the editor and take an earlier version under **History**.
 
-**These do not come back:** files, comments, and posts that were deleted for good. Before you give an app a big task, take a [backup with files](backups-and-moving.md#take-a-backup-and-download-it).
+**These do not come back:** files, comments, and posts that were deleted for good. A deleted category comes back without its posts. Before you give an app a big task, take a [backup with files](backups-and-moving.md#take-a-backup-and-download-it).
 
 <p>
   <picture>

@@ -5,11 +5,11 @@ A new site saves its database every night at 03:00 and keeps the last seven back
 ## Take a backup and download it
 
 1. Open **Tools**, **Backups**.
-2. Tick **With files** and press **Back up now**.
+2. Tick **With files** and press **Back up now**. On a phone it is a switch.
 3. When it is done, move the pointer over the new backup in the list and press **Download**. On a phone, the three dots beside it open the same choices.
-4. Keep the file outside your server, for example on your computer and on a second disk.
+4. Keep the file outside your server, for example on your computer and on a second disk. Its name begins with `citepress-backup-`.
 
-You should see the backup at the top of the list, with "Database and files".
+You should see the backup at the top of the list, with "Database and files". On a phone it says "with files".
 
 <p>
   <picture>
@@ -20,7 +20,7 @@ You should see the backup at the top of the list, with "Database and files".
 
 Three things are never in it: fonts that you uploaded, files that visitors sent through a form, and the programs of your plugins. You can install the plugins again; what they stored is in the backup.
 
-**To save the files every night as well,** switch on **Include files** under "Schedule" and press **Save schedule**. Each backup is then much larger, so look at the free space on your server. You can also choose how often it runs and how many are kept. Backups that you take by hand are never deleted by themselves.
+**To save the files every night as well,** switch on **Include files** under "Schedule" and press **Save schedule**. Each backup is then much larger, so look at the free space on your server. You can also choose how often it runs and how many are kept. Backups that you take by hand are never deleted by themselves. On a phone, the schedule opens with the button that begins with "Schedule".
 
 ## Keep your two keys
 

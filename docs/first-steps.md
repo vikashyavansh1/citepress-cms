@@ -5,7 +5,7 @@ You have signed in for the first time. At the end of this guide your site has a 
 ## 1. Answer the first questions
 
 1. **About your site:** type the **Name of your site**. Under "What counts on this site?" choose **Leads** (people who fill in a form) or **Readers** (people who read your pages). It decides what the big chart on your dashboard shows. Press **Continue**.
-2. **May your site help us improve CitePress?** Choose **Yes, send them** or **No, do not send them**. It is about usage and error logs, never about your content or your visitors. You can change it later.
+2. **May your site help us improve CitePress?** Choose **Yes, send them** or **No, do not send them**, and press **Continue**. It is about usage and error logs, never about your content or your visitors. You can change it later under **Settings**, **General**.
 3. **Make it yours:** choose **Light** or **Dark** for the admin. Press **Finish**.
 
 You may also be asked to accept the terms of use, if nobody has done that during the installation.
@@ -50,13 +50,13 @@ Your page saves itself as a draft while you write. Nobody can see it yet.
   </picture>
 </p>
 
-4. Press **Publish now**.
+4. Press **Publish now**, or **Schedule** if you chose a day.
 
 You should see the address of your page. Press **View page** to open it.
 
 If you change the page later, press **Update**. Changes to a page that is live never go out by themselves.
 
-Posts work in the same way: open **Posts**, **Add new**. A post is news with a date, a page is something that stays, such as "About us".
+Posts work in the same way: open **Posts**, **Add new**. A post is news: visitors see its title, author, date and picture above your text. A page is something that stays, such as "About us", and shows only what you put on it.
 
 ## 4. Make it your front page
 
@@ -77,7 +77,7 @@ A new site has a plain header with its name. For a menu of your own you make the
 
 1. Open **Appearance**, **Menus**, and press **Add menu**.
 2. Type a name, for example "Main menu". Tick the pages that belong in it.
-3. Press **Add menu**. You can put the items in another order, add a link of your own, and press **Save changes**.
+3. Press **Add menu**. You can put the items in another order or add a link of your own. If you write posts, open **Own link** and add the address `/blog` with the name "Posts", so that visitors find them. Then press **Save changes**.
 
 **The header:**
 
@@ -103,8 +103,9 @@ A footer works in the same way. Colours and type are under **Appearance**, **Sty
   </picture>
 </p>
 
-4. Add a page named "Contact". Type `/`, choose **Form**, and pick your form.
+4. Add a page named "Contact". Type `/form`, choose **Form**, and pick your form.
 5. Publish the page, open it, and send yourself a message.
+6. Show the page in your menu: open **Appearance**, **Menus**, tick "Contact" under **Pages**, press **Add 1 to the menu** and then **Save changes**.
 
 You should find your message in the admin under **Forms**, **Submissions**. To get an email for each one, [set up email](email.md).
 

@@ -49,7 +49,7 @@ The first screen shows what needs you today: new messages, comments to approve, 
 
 ### Write and publish
 
-Type `/` and choose a block: text, picture, video, table, form and more. Drafts save by themselves. A last look shows what is missing. Then you publish, now or on a day you choose.
+Type `/` and choose a block: a paragraph, an image, a table and more. Type `/video` or `/form` to find those. Drafts save by themselves. A last look shows what is missing. Then you publish, now or on a day you choose.
 
 <p>
   <picture>

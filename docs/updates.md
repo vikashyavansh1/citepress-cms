@@ -53,8 +53,8 @@ At the end you should see a line that begins with `Rolled back`.
 
 | It says | What to do |
 |---|---|
-| "The updates could not be checked" | Nothing was changed. Press **Check now** later. |
-| "The file on offer is not the one we published" | Nothing was changed. Do not install CitePress from anywhere else. Press **Check now** later. |
+| "The update server did not answer" or "No news about updates since" and a date | Your site works as usual. Press **Try again** later. |
+| "The updates could not be checked, so none is offered" or "The file on offer is not the one we published" | Nothing was changed. Do not install CitePress from anywhere else. Press **Check now** later. |
 | "Updates are switched off on this server" or "This server cannot install it by button yet" | If your site has a key, use `sudo citepress update` as above. |
 
 If a warning stays, [ask us](../SUPPORT.md).

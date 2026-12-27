@@ -63,7 +63,7 @@ You can upload a theme that you have as a `.zip` file, for example one that some
 
 1. Open **Appearance**, **Themes**, and press **Upload theme**.
 2. Choose the file. Installing does not change your site.
-3. Press **Activate** and read the question. It says what changes and what stays as it is.
+3. Press **Activate** and read the question. It says what stays as it is. Confirm it with **Activate**.
 
 Visitors see the new look at once. If you do not like it, press **Switch off** in the menu of the theme.
 

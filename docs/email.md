@@ -2,7 +2,7 @@
 
 Your site works without email, but it cannot tell you when somebody fills in a form. This guide connects it to a mailbox.
 
-Until then nothing is lost: the messages from your forms are in the admin under **Forms**, **Submissions**. Invitations and links for a new password are shown on the screen to the person who starts them.
+Until then nothing is lost: the messages from your forms are in the admin under **Forms**, **Submissions**. Invitations and links for a new password that you make under **Users** are shown on your screen. If you forget your own password, the sign-in page says what to do.
 
 ## Choose a way
 
@@ -33,8 +33,8 @@ You should get an email from your site. If not, the page says what the mail serv
 With this way your site sends as an address of your company. It can send only. It can never read a mailbox.
 
 1. At **Google Workspace** press **Set up**.
-2. Follow the seven steps on the page. Each one has a picture of what you see at Google and says what to press there.
-3. At the end sign in at Google, tick **Send email on your behalf** and press **Continue**.
+2. Follow the seven steps on the page. They say what to press, with pictures of what you see at Google.
+3. At the end press **Connect with Google**, sign in, tick **Send email on your behalf** and press **Continue**.
 4. You come back to your site. Send yourself a test.
 
 You should get the test email. If Google shows an error, look at "If Google says no" at the end of that page. It also says what is different for an ordinary Gmail address.
@@ -53,6 +53,6 @@ To look at it again later, open **Settings**, **Email**, and press **Send a test
 
 ## If your site could not send for a while
 
-Notices about form messages wait for up to 3 days. When email works again, they go out. The messages themselves always stay in the admin.
+Notices about form messages wait for up to 3 days. When email works again, they go out. A confirmation to the visitor is not sent later. The messages themselves always stay in the admin.
 
 Next: [Move from WordPress](move-from-wordpress.md), or [Backups](backups-and-moving.md) if your site is new
