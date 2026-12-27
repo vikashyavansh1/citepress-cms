@@ -78,7 +78,9 @@ You should see "Bringing your site over". You can leave this page; it keeps goin
 3. Open **See your posts** and look at a few posts, above all long ones and those with pictures.
 4. Do you want to show comments? Open **Settings**, **Discussion**, switch on **Allow comments** and press **Save changes**. They appear under your posts, not under pages.
 
-**You already have a page at an old address,** for example "Contact"? Yours stays there. The old one gets another address, and the result names it.
+**You already have a page at an old address,** for example "Contact"? Yours stays there. The old one gets another address, and the result names it. The check then says "1 to look at": the address answers, but with another page than on the old site. Read what is written beside it.
+
+**Posts that were planned in WordPress** go live here on the same day. If that day has passed since you made the export file, they are live at once.
 
 **Your old site showed its posts on a page of its own?** At `/blog`, CitePress shows them by itself, so an empty page from there arrives as a draft. A page at another address, for example `/news`, arrives empty. Put it in the trash. Then open **SEO**, **Redirects**, and send `/news` to `/blog`.
 
