@@ -62,7 +62,7 @@ You should see what the file holds. Nothing is written yet.
 4. Untick what you do not want. If you want to look at everything before it is public, switch on **Bring in as drafts**.
 5. Press **Continue**.
 
-**You use the address instead?** Choose **Site address** in step 1, type the public address of your old site and press **Read the site**. Everything after that is the same.
+**You use the address instead?** Choose **Site address** in step 1, type the public address of your old site and press **Read the site**. Everything after that is the same. What your old site does not show to visitors stays behind, and the result names it.
 
 ## 4. Choose where everything goes
 
@@ -71,7 +71,7 @@ You should see what the file holds. Nothing is written yet.
 3. Leave **Fetch the pictures too** and **Point old links at this site** switched on.
 4. Press the **Import** button. It shows how many items come over.
 
-You should see "Bringing your site over". You can leave this page; it keeps going. If it stops part-way, press **Resume from item** with its number. What has arrived stays.
+You should see "Bringing your site over". You can leave this page; it keeps going. If it stops part-way, press **Resume from item** with its number. What has arrived stays. If your old site did not answer, press **Try again** a little later, or choose **Use an export file**.
 
 ## 5. Check the result
 
