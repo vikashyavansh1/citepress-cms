@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/brand/hero.webp" width="100%" alt="Your website finally listens. Meet CitePress, the CMS you run by chatting">
+  <img src="assets/brand/hero.webp" width="100%" alt="Your website finally listens. Meet CitePress, the CMS you run by chatting. The CitePress mascot wears headphones with the signs of Claude and ChatGPT, two apps you can connect">
 </p>
 
 <h1 align="center">
@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>A website system (CMS) for your own server.</b><br>
-  Write, publish and answer your visitors in one admin, or ask Claude or ChatGPT to do the work.<br>
+  Write, publish and answer your visitors in one admin, or connect Claude or ChatGPT over MCP and let the app do the work.<br>
   Free for any number of sites. AI apps and updates come with CitePress Pro.
 </p>
 
@@ -165,7 +165,9 @@ The [install guide](docs/install.md) goes through every step, says what to do wh
   </picture>
 </p>
 
-To connect, open **Cite MCP** in the admin, copy the address, add it in Claude or ChatGPT as a connector, and press **Allow**. The [guide for AI apps](docs/connect-ai-apps.md) shows how.
+To connect, open **Cite MCP** in the admin, copy the address, add it in Claude or ChatGPT as a connector, and press **Allow**. The [guide for AI apps](docs/connect-ai-apps.md) shows how. The connection uses MCP, an open standard, so other apps that speak it can connect too.
+
+<sub>Claude is a product of Anthropic, and ChatGPT is a product of OpenAI. Neither company makes, checks or recommends CitePress.</sub>
 
 ## Move from WordPress
 
