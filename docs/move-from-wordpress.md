@@ -25,6 +25,8 @@ There are two ways to import. You need no plugin in WordPress for either.
 
 **Take the export file if you can sign in to WordPress.** The address is for a site where you cannot. Private posts and posts with a password arrive as drafts, so nothing becomes public that was not public before.
 
+Your texts keep their headings, lists, quotes and links. Pictures keep the words under them, and films from YouTube and Vimeo keep their player. **Columns stand one below the other,** because a post here has one column. Where a WordPress plugin drew something from a code in square brackets, for example `[contact-form-7]`, the code stays in the text, and the result names it with the post.
+
 These things stay behind: your theme and its page templates, plugins and what they stored, "Additional CSS", menus and templates made in the WordPress site editor, passwords, and items in the trash.
 
 **You have a WooCommerce shop?** Its products, orders and customers do not come along either. Products move with our plugin [Cite Commerce](plugins-and-themes.md#plugins-that-we-make): export them in WooCommerce, then open **Setup**, **Import & export** in the plugin. Orders and customers stay behind, so export them and keep the files. Your customers need new accounts.
