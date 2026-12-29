@@ -103,7 +103,7 @@ On a new server you may also read `This server is updating itself. Waiting until
 It is done when you see this, with your own address and link:
 
 ```
-==> CitePress 0.28.12 answers
+==> CitePress 1.0.0 answers
 
   Your site is ready: https://example.com. (...)
 

@@ -50,7 +50,7 @@ body:
     attributes:
       label: Which version of CitePress?
       description: It is in the admin under Dashboard, Updates. If the installation did not finish, write "not installed".
-      placeholder: "0.28.12"
+      placeholder: "1.0.0"
     validations:
       required: true
   - type: input

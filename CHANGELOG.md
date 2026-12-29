@@ -2,7 +2,7 @@
 
 The newest version is at the top. The [guide to updates](docs/updates.md) says how to get it.
 
-## 0.28.12
+## 1.0.0
 
 1 January 2027. The first version that everybody can install.
 

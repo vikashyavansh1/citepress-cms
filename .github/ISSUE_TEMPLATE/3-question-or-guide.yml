@@ -34,4 +34,4 @@ body:
     attributes:
       label: Which version of CitePress?
       description: It is in the admin under Dashboard, Updates.
-      placeholder: "0.28.12"
+      placeholder: "1.0.0"
