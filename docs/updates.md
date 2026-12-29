@@ -56,6 +56,7 @@ At the end you should see a line that begins with `Rolled back`.
 | "The update server did not answer" or "No news about updates since" and a date | Your site works as usual. Press **Try again** later. |
 | "The updates could not be checked, so none is offered" or "The file on offer is not the one we published" | Nothing was changed. Do not install CitePress from anywhere else. Press **Check now** later. |
 | "could not reach panel.citepress.org, which gives each site the key of this version" | Nothing was changed, and your site works as usual. Try again in a few minutes. If it says the same, [your server cannot reach us](troubleshooting.md#the-admin-says-that-your-site-could-not-get-its-licence). |
+| "something between this server and the CitePress server turned it away" or "something on the way to the CitePress server turned this site away" | A firewall or a protection against robots stopped the question before it reached us. Nothing was changed, and your licence is fine. Try again later. If it stays like this, [write to us](https://citepress.org/contact) and tell us the IP address of your server. |
 | "Updates are switched off on this server" or "This server cannot install it by button yet" | If your site has a key, use `sudo citepress update` as above. |
 
 If a warning stays, [ask us](../SUPPORT.md).

@@ -169,6 +169,7 @@ You see `The install did not finish:` and the reason, or a line that begins with
 | `CitePress is already installed` | There is a site on this server. Look at it with `sudo citepress status`. |
 | `Docker is installed here, but not its part Compose` | See [Docker without Compose](troubleshooting.md#docker-without-compose). |
 | `could not reach panel.citepress.org` | Your server has to reach this address on port 443. Look at the firewall of your hosting company, also at the rules for outgoing connections. Then run the same command again. |
+| `something between this server and panel.citepress.org turned it away`, or `curl: (22) The requested URL returned error: 403` | A firewall or a protection against robots stopped your server before it reached us. Nothing is wrong with your site or your licence. Run the same command again in a few minutes. If it says the same, [write to us](https://citepress.org/contact) and tell us the IP address of your server. |
 | `Downloads are paused while we repair a problem` | Nothing on your server was changed. Try again later. |
 | Something else | Run the same command again. If it stops again, look at the end of the log: |
 
