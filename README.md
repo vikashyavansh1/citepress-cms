@@ -205,6 +205,8 @@ One key is for one site. When Pro ends, your site and your admin keep working, a
 
 **Do I have to use AI, or write code?** No. You can do everything by hand in the admin.
 
+**Can I read and change its code?** Not all of it. The program files are encrypted, which protects our work from being copied. Your content and your own designs, pages and plugins are never encrypted, and you can take them out at any time. [More about it](docs/licence-and-pro.md#the-encrypted-program-files)
+
 **How is it different from WordPress?** WordPress runs on almost any web hosting, has thousands of ready designs and plugins, and its updates are free. CitePress needs a server of its own and has no collection of themes yet. In return, forms, redirects, texts for search engines, backups and feedback on the page are built in.
 
 **May I use it for clients?** Yes, for as many client sites as you like, and you may charge for your work. Each site needs a server of its own. [What agencies should know first](docs/faq.md#for-agencies)
@@ -213,7 +215,7 @@ One key is for one site. When Pro ends, your site and your admin keep working, a
 
 **What does my site send to you?** Technical details such as its address and version, for the free licence and for Pro. Not your content or your visitors' data, except in emails, if they go through our server. Usage and error logs are sent only if you say yes. [The full list](docs/licence-and-pro.md#what-your-site-sends-to-us)
 
-**And if my site cannot reach you?** For 30 days nothing changes. After that, nothing can be written, uploaded, designed or installed there until it has its licence again. The public site, signing in, deleting and backups go on. If we ever close, sites run on by themselves, at the latest after 12 months.
+**And if my site cannot reach you?** A new site needs us once, for its first start. After that nothing changes for 30 days. Then nothing can be written, uploaded, designed or installed there until it has its licence again. The public site, signing in, deleting and backups go on. If we ever close, sites run on by themselves, at the latest after 12 months.
 
 More [questions and answers](docs/faq.md)
 

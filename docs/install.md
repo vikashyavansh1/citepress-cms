@@ -168,6 +168,7 @@ You see `The install did not finish:` and the reason, or a line that begins with
 | `not a domain` | Type a name such as `example.com`, not the number of the server. |
 | `CitePress is already installed` | There is a site on this server. Look at it with `sudo citepress status`. |
 | `Docker is installed here, but not its part Compose` | See [Docker without Compose](troubleshooting.md#docker-without-compose). |
+| `could not reach panel.citepress.org` | Your server has to reach this address on port 443. Look at the firewall of your hosting company, also at the rules for outgoing connections. Then run the same command again. |
 | `Downloads are paused while we repair a problem` | Nothing on your server was changed. Try again later. |
 | Something else | Run the same command again. If it stops again, look at the end of the log: |
 

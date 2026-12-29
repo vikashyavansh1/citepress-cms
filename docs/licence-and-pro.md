@@ -18,7 +18,17 @@ Every new site gets a free licence from us, by itself, when it starts for the fi
 
 **If your site cannot reach us,** nothing changes for 30 days. After that, nothing can be written, uploaded, designed or installed there until it has its licence again. Your public site, signing in, deleting and backups go on. If we ever close, sites run on by themselves, at the latest after 12 months.
 
-Your server has to reach `panel.citepress.org` for this. If the admin says that your site could not get its licence, see [Troubleshooting](troubleshooting.md#the-admin-says-that-your-site-could-not-get-its-licence).
+Your server has to reach `panel.citepress.org` for its licence. If the admin says that your site could not get its licence, see [Troubleshooting](troubleshooting.md#the-admin-says-that-your-site-could-not-get-its-licence).
+
+## The encrypted program files
+
+The program files of CitePress are encrypted. This protects our work from being copied.
+
+- **You notice nothing of it.** Each site gets the key from us by itself, before its first start and before an update. It costs nothing, and the site keeps it.
+- **A site that runs goes on when it cannot reach us,** also after a restart. A new site waits with its first start, and an update stops before it changes anything.
+- **What is yours is never encrypted:** your content, your designs and pages, and your own plugins and themes. You can take them out at any time.
+
+What you may do with these files is in section 4 of the [licence](../LICENSE.md).
 
 ## Get Pro
 

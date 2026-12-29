@@ -85,6 +85,6 @@ CitePress checks uploaded files for viruses. The scanner alone takes about 3 GB.
 
 ## If a firewall controls what goes out
 
-Your server has to reach the internet. Besides the usual downloads, it needs `panel.citepress.org` and `downloads.citepress.org` on port 443. CitePress gets its free licence and its updates from there.
+Your server has to reach the internet. Besides the usual downloads, it needs `panel.citepress.org` and `downloads.citepress.org` on port 443. CitePress gets its free licence, the key for its program files and its updates from there. Without that key a new site cannot start.
 
 Next: [Domain and https](domain-and-https.md)
