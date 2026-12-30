@@ -18,7 +18,7 @@
 
 **Does it come with ready-made designs?** No. A new site has a plain look; the shop in our pictures is a demo that we built. You make it your own with colours, fonts, menus and templates, or upload a theme that you have. CitePress has no collection of themes yet. See [Plugins and themes](plugins-and-themes.md).
 
-**Can my WordPress theme or plugins be used?** No. Your posts, pages, pictures and comments move, your theme and plugins do not. See [Move from WordPress](move-from-wordpress.md).
+**Can my WordPress theme or plugins be used?** No. Your posts, pages, pictures and comments move, your theme and plugins do not. With CitePress Pro, Claude can rebuild the look of your old site here. See [Move from WordPress](move-from-wordpress.md).
 
 **Can I have pages in several languages?** Yes. You write the translations, and CitePress tells search engines which pages belong together. Open a page, then **Language** in the page settings, and choose a language under **Add a language**: you get a copy as a draft, and write the translation there. For visitors, add the block **Language switcher** to your header under **Appearance**, **Templates**. The admin itself is in English.
 

@@ -187,6 +187,8 @@ In WordPress, open **Tools**, **Export**, and save all content as a file. In Cit
 | Categories, tags, authors and classic menus | Passwords |
 | Titles and descriptions from Yoast or Rank Math | Items in the trash |
 
+Your old site is not WordPress, or you want its design too? With CitePress Pro, choose **With Claude**: it looks at your old site and builds it here, as drafts.
+
 Old addresses of your posts and pages lead to the new ones. One button checks them all and shows any that do not work. The [guide for WordPress sites](docs/move-from-wordpress.md) has every step.
 
 ## Free, and CitePress Pro

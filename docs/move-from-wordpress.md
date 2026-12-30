@@ -11,7 +11,7 @@ You bring your posts, pages, pictures and comments to CitePress while your old s
 
 ## What comes with you
 
-There are two ways to import. You need no plugin in WordPress for either.
+There are two ways to import by yourself. You need no plugin in WordPress for either. There is a third way that brings the design too: [with Claude](#or-let-claude-do-it).
 
 | | With the export file | With the address only |
 |---|:---:|:---:|
@@ -29,6 +29,12 @@ There are two ways to import. You need no plugin in WordPress for either.
 Your texts keep their headings, lists, quotes and links. Pictures keep the words under them, and films from YouTube and Vimeo keep their player. **Columns stand one below the other,** because a post here has one column. Where a WordPress plugin drew something from a code in square brackets, for example `[contact-form-7]`, the code stays in the text, and the result names it with the post.
 
 These things stay behind: your theme and its page templates, plugins and what they stored, "Additional CSS", menus and templates made in the WordPress site editor, passwords, and items in the trash.
+
+### Or let Claude do it
+
+Your old site is not WordPress, or you want its design here as well? Open **Tools**, **Import**, and choose **With Claude**. Claude looks at your old site in your Chrome browser and builds it here: pages, colours, fonts, header, menu and templates. Everything arrives as a draft, and you publish it.
+
+You need [CitePress Pro](licence-and-pro.md), Claude [connected to your new site](connect-ai-apps.md), and "Claude for Chrome", which needs a paid Claude plan. The page names each of them and gives you the message for Claude to copy. Sign in to your old site yourself: Claude never needs your password. Comments and accounts do not come this way. If you have many posts, Claude asks you to import them with the file first, and then does the rest.
 
 **You have a WooCommerce shop?** Its products, orders and customers do not come along either. Products move with our plugin [Cite Commerce](plugins-and-themes.md#plugins-that-we-make): export them in WooCommerce, then open **Setup**, **Import & export** in the plugin. Orders and customers stay behind, so export them and keep the files. Your customers need new accounts.
 
@@ -63,11 +69,11 @@ You should see what the file holds. Nothing is written yet.
 4. Untick what you do not want. If you want to look at everything before it is public, switch on **Bring in as drafts**.
 5. Press **Continue**.
 
-**You use the address instead?** Choose **Site address** in step 1, type the public address of your old site and press **Read the site**. Everything after that is the same. What your old site does not show to visitors stays behind, and the result names it.
+**You use the address instead?** Choose **Site address** in step 1, type the public address of your old site and press **Read the site**. Everything after that is the same. What your old site does not show to visitors stays behind, and the result names it. If your old site lets no other program read it, the page tells you where in WordPress you switch that on again (it is called "REST API").
 
 ## 4. Choose where everything goes
 
-1. Look at the list "Their type". Posts go to posts and pages to pages. A kind of content of your own, for example "Recipes", gets a content type of its own here: **New: Recipes** is already chosen. Its fields, its groups and its addresses come with it. An export file does not hold its proper name, so look at the name in the box and correct it. You can also choose something that is here already, or **Leave it out**.
+1. Look at the list "Their type". Posts go to posts and pages to pages. A kind of content of your own, for example "Recipes", gets a content type of its own here: **New: Recipes** is already chosen. Its fields, its groups and its addresses come with it. Fields that you made for posts and pages with Advanced Custom Fields come along too. An export file does not hold its proper name, so look at the name in the box and correct it. You can also choose something that is here already, or **Leave it out**.
 2. Under "Authors", choose **Create an account for each one** or **Make me the author of everything**. New accounts are switched off, so nobody can sign in with them. To let somebody in later, open **Users**, and at the name press **Reactivate** and then **Send reset link**. They are contributors then: they write, and somebody else publishes. For more, press **Edit** and choose another role. Passwords do not come along.
 3. Leave **Fetch the pictures too** and **Point old links at this site** switched on.
 4. Press the **Import** button. It shows how many items come over.
