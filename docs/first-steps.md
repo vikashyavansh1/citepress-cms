@@ -71,22 +71,20 @@ Open your site. You should see your page.
 
 ## 5. Add a menu
 
-A new site has a plain header with its name. For a menu of your own you make the menu first, and then a header that shows it.
-
-**The menu:**
+A new site has a plain header with its name and links to what it has. A menu of your own takes the place of those links.
 
 1. Open **Appearance**, **Menus**, and press **Add menu**.
 2. Type a name, for example "Main menu". Tick the pages that belong in it.
 3. Press **Add menu**. You can put the items in another order or add a link of your own. If you write posts, open **Own link** and add the address `/blog` with the name "Posts", so that visitors find them. Then press **Save changes**.
 
-**The header:**
+Open your site. You should see the name of your site and your menu at the top of every page. Does your menu have another name, and is it not there? Press **Show it in the header** at the menu.
 
-1. Open **Appearance**, **Templates**, and press **Add template**. A template is a part of the design that many pages share.
+**A header of your own design,** with your logo or a button, is a template: a part of the design that many pages share.
+
+1. Open **Appearance**, **Templates**, and press **Add template**.
 2. Type a name, for example "Header". Under "What it draws" choose **Header**. Leave **Every page** and **Blocks** as they are.
-3. Under "What it renders" press **Site title**, then **Menu**. At "Choose a menu…" choose your menu.
-4. Press **Add template**.
-
-Open your site. You should see the name of your site and your menu at the top of every page.
+3. Under "What it renders" press what the header should show, for example **Site title** and **Menu**. At "Choose a menu…" choose your menu.
+4. Press **Add template**. From now on it is shown instead of the plain header.
 
 A footer works in the same way. Colours and type are under **Appearance**, **Styles**.
 

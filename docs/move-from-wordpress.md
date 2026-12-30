@@ -22,6 +22,7 @@ There are two ways to import. You need no plugin in WordPress for either.
 | Authors with their email address | Yes | No |
 | Titles and descriptions from Yoast or Rank Math | Yes | No |
 | Classic menus, up to two levels | Yes | No |
+| Your own kinds of content, for example "Recipes" or "Team", with their fields | Yes | Where WordPress gives them out |
 
 **Take the export file if you can sign in to WordPress.** The address is for a site where you cannot. Private posts and posts with a password arrive as drafts, so nothing becomes public that was not public before.
 
@@ -66,7 +67,7 @@ You should see what the file holds. Nothing is written yet.
 
 ## 4. Choose where everything goes
 
-1. Look at the list "Their type". Posts go to posts and pages to pages. For anything else, choose where it goes, or **Leave it out**.
+1. Look at the list "Their type". Posts go to posts and pages to pages. A kind of content of your own, for example "Recipes", gets a content type of its own here: **New: Recipes** is already chosen. Its fields, its groups and its addresses come with it. An export file does not hold its proper name, so look at the name in the box and correct it. You can also choose something that is here already, or **Leave it out**.
 2. Under "Authors", choose **Create an account for each one** or **Make me the author of everything**. New accounts are switched off, so nobody can sign in with them. To let somebody in later, open **Users**, and at the name press **Reactivate** and then **Send reset link**. They are contributors then: they write, and somebody else publishes. For more, press **Edit** and choose another role. Passwords do not come along.
 3. Leave **Fetch the pictures too** and **Point old links at this site** switched on.
 4. Press the **Import** button. It shows how many items come over.
@@ -90,7 +91,8 @@ You can run the import again, for example when you have written something new in
 
 ## 6. Build the parts that WordPress plugins and your theme did
 
-- **Front page, menu and header:** [First steps](first-steps.md), steps 4 and 5. With the export file your old menu is already under **Appearance**, **Menus**, so you only need the header that shows it.
+- **Front page, menu and header:** [First steps](first-steps.md), steps 4 and 5. With the export file your old menu is already under **Appearance**, **Menus**, where you press **Show it in the header**.
+- **Your own kinds of content:** their pages show the text, and the fields need a template. Open **Appearance**, **Templates**, and press **Add template**. Under "What it draws" choose **Single item**, and under "Use it for" **Every item of one type**. In a part with HTML, `{{ post.field.price }}` prints the field with the key `price`. The key of each field is under **Content types**.
 - **Contact form:** [First steps](first-steps.md), step 6. Forms of WordPress plugins do not come along.
 - **Email:** [Email](email.md)
 - **Shop, courses, newsletter:** [Plugins and themes](plugins-and-themes.md)
