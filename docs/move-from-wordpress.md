@@ -32,9 +32,9 @@ These things stay behind: your theme and its page templates, plugins and what th
 
 ### Or let Claude do it
 
-Your old site is not WordPress, or you want its design here as well? Open **Tools**, **Import**, and choose **With Claude**. Claude looks at your old site in your Chrome browser and builds it here: pages, colours, fonts, header, menu and templates. Everything arrives as a draft, and you publish it.
+Your old site is not WordPress, or you want its design here as well? Open **Tools**, **Import**, and choose **With Claude**. Claude looks at your old site in your Chrome browser and builds it here: pages, colours, fonts, header, menu and templates. Pages and posts arrive as drafts, templates are switched off, and you publish them. Menus, fields and settings are live at once.
 
-You need [CitePress Pro](licence-and-pro.md), Claude [connected to your new site](connect-ai-apps.md), and "Claude for Chrome", which needs a paid Claude plan. The page names each of them and gives you the message for Claude to copy. Sign in to your old site yourself: Claude never needs your password. Comments and accounts do not come this way. If you have many posts, Claude asks you to import them with the file first, and then does the rest.
+You need [CitePress Pro](licence-and-pro.md), Claude [connected to your new site](connect-ai-apps.md), and "Claude for Chrome", which needs a paid Claude plan. The page names each of them and gives you the message for Claude to copy. When you connect Claude, also tick **Administer**: menus, templates and your own kinds of content need it, and you can disconnect it after the move. Sign in to your old site yourself: Claude never needs your password. Comments and accounts do not come this way. If you have many posts, Claude asks you to import them with the file first, and then does the rest.
 
 **You have a WooCommerce shop?** Its products, orders and customers do not come along either. Products move with our plugin [Cite Commerce](plugins-and-themes.md#plugins-that-we-make): export them in WooCommerce, then open **Setup**, **Import & export** in the plugin. Orders and customers stay behind, so export them and keep the files. Your customers need new accounts.
 

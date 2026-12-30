@@ -19,7 +19,7 @@ You should see your dashboard, with a list named "Get your site ready".
   </picture>
 </p>
 
-This is a dashboard after some weeks of use; yours is still empty. The menu is on the left. The name of your site at the top left opens the site itself.
+This is a dashboard after some weeks of use; yours is still empty. The menu is on the left. The name of your site at the top left opens the site itself. Not every form of yours brings leads? Press **Arrange**, and take the tick from a form that does not count.
 
 ## 2. Write your first page
 

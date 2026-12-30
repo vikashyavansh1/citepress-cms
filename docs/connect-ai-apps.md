@@ -53,6 +53,8 @@ What the app reads goes to the company that makes it. Think of that if people se
 
 To choose other permissions later, disconnect the app and connect it again.
 
+**An app can report a limit of CitePress to us.** With **Write** it can send us a short text, for example that something is missing. It has to show you the text first and wait for your yes. Its text, your name and e-mail address, and the title and address of your site come to us. A site can send five a day.
+
 **A plugin can have tools of its own for AI apps.** No app sees them until you allow them: open **Plugins**, **Installed**, press **Details** beside the plugin, open **Tools for AI apps** and press **Allow tools**. The app sees them after it connects again.
 
 ## Try it
