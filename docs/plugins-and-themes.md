@@ -25,6 +25,7 @@ You find them in the list under **Plugins**, **Add new**.
 |---|---|
 | **Cite Commerce** | A shop with products, stock, orders and coupons. Your customers pay with Stripe, PayPal or Razorpay, by bank transfer or on delivery |
 | **Cite LMS** | Courses, enrolments and certificates |
+| **Cite Directory** | The answers of a form as a public list people can search. You choose what is shown and what stays private |
 | **Cite Newsletter** | Newsletters from your own email account |
 | **Cite Google Kit** | Google Analytics, Search Console, PageSpeed and AdSense on one page |
 | **Cite Reviews** | Your Google reviews on your site |

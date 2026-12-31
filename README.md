@@ -16,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="#what-people-build-with-it">Use cases</a> &nbsp;·&nbsp;
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="docs/README.md">Guides</a> &nbsp;·&nbsp;
   <a href="#move-from-wordpress">Move from WordPress</a> &nbsp;·&nbsp;
@@ -86,6 +87,21 @@ Your team or your client clicks a spot on the live page and writes what should c
     <img src="assets/gifs/feedback-light.gif" width="100%" alt="Leaving feedback on the live page: a click on the part that is meant, a short note, and the note in the admin">
   </picture>
 </p>
+
+## What people build with it
+
+| You want | How you do it in CitePress |
+|---|---|
+| **A site for your business** | Pages, a contact form with its own inbox, and titles and descriptions for Google, all built in |
+| **A blog or a magazine** | Drafts, dates for publishing, categories, authors and comments, all built in |
+| **Projects, recipes or listings** | A content type of your own, with the fields you choose |
+| **A shop** | The plugin **Cite Commerce**: products, stock, orders and coupons, paid through Stripe, PayPal or Razorpay |
+| **Online courses** | The plugin **Cite LMS**: courses, enrolments and certificates |
+| **A public directory** | The plugin **Cite Directory**: the answers of a form as a list people can search. You choose what stays private |
+| **Sites for your clients** | An account for each client that only looks and comments. [What agencies should know first](docs/faq.md#for-agencies) |
+| **A site you run by chatting** | Claude or ChatGPT writes, sorts and answers feedback for you. This needs [CitePress Pro](#free-and-citepress-pro) |
+
+You add plugins in the admin. [All plugins that we make](docs/plugins-and-themes.md#plugins-that-we-make)
 
 ## See it at work
 
