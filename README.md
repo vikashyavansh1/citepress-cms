@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/brand/hero.webp" width="100%" alt="The website CMS you run from Claude or ChatGPT. CitePress is a content management system for your own server: connect Claude or ChatGPT over MCP and ask for what you need. Beside it, the CitePress admin with its posts">
+  <img src="assets/brand/hero.webp" width="100%" alt="The agentic CMS. Run your website from Claude or ChatGPT, over MCP. Two cursors named Claude and ChatGPT work on a website, and the CitePress mascot looks over its top edge">
 </p>
 
 <h1 align="center">
@@ -10,7 +10,7 @@
 </h1>
 
 <p align="center">
-  <b>A website system (CMS) for your own server.</b><br>
+  <b>The agentic content management system (CMS) for your own server.</b><br>
   Write, publish and answer your visitors in one admin, or connect Claude or ChatGPT over MCP and let the app do the work.<br>
   Free for any number of sites. AI apps and updates come with CitePress Pro.
 </p>
