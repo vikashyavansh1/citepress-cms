@@ -105,17 +105,10 @@ You add plugins in the admin. [All plugins that we make](docs/plugins-and-themes
 
 ## See it at work
 
-<p>
-  <a href="assets/video/citepress-at-work.mp4">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/video/citepress-at-work-poster-dark.png">
-      <img src="assets/video/citepress-at-work-poster.png" width="100%" alt="Play the video: run your website from Claude or ChatGPT">
-    </picture>
-  </a>
-</p>
+https://github.com/user-attachments/assets/7f452f74-71d1-4514-8b11-3899c70e2834
 
 <p align="center">
-  <sub>99 seconds, no sound. Claude builds and runs an example shop over MCP. The screens and the steps are real, without the waiting time. The chat window and the weekly routine are drawn as examples.</sub>
+  <sub>63 seconds, no sound. You ask Claude to set up CitePress on your server, then you run the site from Claude or ChatGPT over MCP. Animated and shortened; the names of the tools are the real ones. AI apps come with <a href="#free-and-citepress-pro">CitePress Pro</a>.</sub>
 </p>
 
 ## Install
