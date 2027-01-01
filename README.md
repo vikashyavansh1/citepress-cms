@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/brand/hero.webp" width="100%" alt="The agentic CMS. Run your website from Claude or ChatGPT, over MCP. Two cursors named Claude and ChatGPT work on a website, and the CitePress mascot looks over its top edge">
+  <img src="assets/brand/hero.webp" width="100%" alt="The agentic website CMS. Build and run your website from Claude or ChatGPT with the MCP connector. Cursors with their logos work on a website, and the CitePress mascot looks over its top edge">
 </p>
 
 <h1 align="center">
