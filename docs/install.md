@@ -7,6 +7,8 @@ This guide goes from a new server to your first sign-in. You need
 
 You can read first [what the installer does to your server](#what-the-installer-does-to-your-server).
 
+**You would rather not type commands?** [Let Claude install it](#let-claude-install-it).
+
 ## 1. Sign in to your server
 
 Open the program **Terminal** on your computer, on Windows **PowerShell**. Type this with the address of your server:
@@ -136,6 +138,52 @@ sudo citepress admin-link you@example.com
 ```
 
 You should see a new link. It works once, for one hour.
+
+## Let Claude install it
+
+Claude Code can do steps 1 to 4 for you. It is the Claude that may run commands on your computer; the normal chat cannot reach your server. You need a Claude account that includes it. CitePress Pro is not needed for this.
+
+Take a new, empty server, because Claude works there with full rights.
+
+1. [Install Claude Code](https://code.claude.com/docs/en/setup) on your computer, not on the server.
+2. Let your computer sign in to the server with a key. Claude cannot type a password there. Many hosting companies let you add a key in their control panel. Or do it yourself with the address of your server. The first line makes a key, if you have none yet:
+
+   ```
+   ssh-keygen -t ed25519
+   ```
+
+   Then on a Mac or Linux:
+
+   ```
+   ssh-copy-id root@203.0.113.10
+   ```
+
+   On Windows, in PowerShell:
+
+   ```
+   type $env:USERPROFILE\.ssh\id_ed25519.pub | ssh root@203.0.113.10 "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
+   ```
+
+   Now `ssh root@203.0.113.10` should open without the password of the server. Type `exit` to leave it.
+3. Start Claude Code and send it this, with your own server, domain and email address:
+
+   ```
+   Hey Claude, please deploy CitePress CMS on my VPS.
+   Follow this guide: https://github.com/vikashyavansh1/citepress-cms/blob/main/docs/install.md
+   My server: ssh root@203.0.113.10
+   My domain: example.com
+   Email address of the administrator: you@example.com
+   Check first that the server fits and that the domain points to it.
+   Ask me whether I accept the terms of use before you install.
+   At the end, show me the link to choose my password.
+   ```
+
+4. Claude Code asks you before it runs a command. Read it, then allow it. When it asks about the [terms of use](https://citepress.org/licence), read them and answer yourself. It then runs the command under [Install without questions](#install-without-questions).
+5. Open the link that it shows and [choose your password](#5-choose-your-password) right away. The link works once, and it stands in your chat until you have used it. Do not tell Claude your new password.
+
+**It stops?** Claude sees the same messages as you would. They are in the table under [If the installation stops](#if-the-installation-stops).
+
+Later, Claude can also work on the site itself, for example write posts. That is another connection, and it needs CitePress Pro: [Connect Claude or ChatGPT](connect-ai-apps.md).
 
 ## What the installer does to your server
 

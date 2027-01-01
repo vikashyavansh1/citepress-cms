@@ -108,7 +108,7 @@ You add plugins in the admin. [All plugins that we make](docs/plugins-and-themes
 https://github.com/user-attachments/assets/7f452f74-71d1-4514-8b11-3899c70e2834
 
 <p align="center">
-  <sub>63 seconds, no sound. You ask Claude to set up CitePress on your server, then you run the site from Claude or ChatGPT over MCP. Animated and shortened; the names of the tools are the real ones. AI apps come with <a href="#free-and-citepress-pro">CitePress Pro</a>.</sub>
+  <sub>63 seconds, no sound. You ask Claude to <a href="docs/install.md#let-claude-install-it">set up CitePress on your server</a>, then you run the site from Claude or ChatGPT over MCP. Animated and shortened; the names of the tools are the real ones. AI apps come with <a href="#free-and-citepress-pro">CitePress Pro</a>.</sub>
 </p>
 
 ## Install
@@ -133,6 +133,8 @@ curl -fsSL https://panel.citepress.org/install.sh | sudo bash
 1. Accept the [terms of use](LICENSE.md), and give your domain and your email address.
 2. Wait. CitePress installs everything it needs, also the certificate for https.
 3. Open the link it shows, choose your password, and you are in.
+
+**Or ask Claude:** "Please deploy CitePress CMS on my VPS." [Let Claude install it](docs/install.md#let-claude-install-it) says what it needs from you.
 
 The [install guide](docs/install.md) goes through every step, says what to do when one fails, and shows [what the line does to your server](docs/install.md#what-the-installer-does-to-your-server).
 
