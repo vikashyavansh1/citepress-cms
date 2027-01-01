@@ -109,13 +109,13 @@ You add plugins in the admin. [All plugins that we make](docs/plugins-and-themes
   <a href="assets/video/citepress-at-work.mp4">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/video/citepress-at-work-poster-dark.png">
-      <img src="assets/video/citepress-at-work-poster.png" width="100%" alt="Play the video: CitePress at work">
+      <img src="assets/video/citepress-at-work-poster.png" width="100%" alt="Play the video: run your website from Claude or ChatGPT">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <sub>88 seconds, no sound. Real screenshots, without the waiting time. The chat window is drawn as an example; its calls and answers are real.</sub>
+  <sub>99 seconds, no sound. Claude builds and runs an example shop over MCP. The screens and the steps are real, without the waiting time. The chat window and the weekly routine are drawn as examples.</sub>
 </p>
 
 ## Install
