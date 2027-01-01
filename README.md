@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/brand/hero.webp" width="100%" alt="Your website finally listens. Meet CitePress, the CMS you run by chatting. The CitePress mascot wears headphones with the signs of Claude and ChatGPT, two apps you can connect">
+  <img src="assets/brand/hero.webp" width="100%" alt="The website CMS you run from Claude or ChatGPT. CitePress is a content management system for your own server: connect Claude or ChatGPT over MCP and ask for what you need. Beside it, the CitePress admin with its posts">
 </p>
 
 <h1 align="center">
