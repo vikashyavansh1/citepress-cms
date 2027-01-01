@@ -105,10 +105,10 @@ You add plugins in the admin. [All plugins that we make](docs/plugins-and-themes
 
 ## See it at work
 
-https://github.com/user-attachments/assets/7f452f74-71d1-4514-8b11-3899c70e2834
+https://github.com/user-attachments/assets/f0f77185-363f-4d55-95d5-91a1bd7c0723
 
 <p align="center">
-  <sub>63 seconds, no sound. You ask Claude to <a href="docs/install.md#let-claude-install-it">set up CitePress on your server</a>, then you run the site from Claude or ChatGPT over MCP. Animated and shortened; the names of the tools are the real ones. AI apps come with <a href="#free-and-citepress-pro">CitePress Pro</a>.</sub>
+  <sub>86 seconds, with a voiceover. You ask Claude to <a href="docs/install.md#let-claude-install-it">set up CitePress on your server</a>. Then you ask Claude or ChatGPT, and CitePress does the work over MCP. Animated and shortened; the names of the tools are the real ones. AI apps come with <a href="#free-and-citepress-pro">CitePress Pro</a>.</sub>
 </p>
 
 ## Install
